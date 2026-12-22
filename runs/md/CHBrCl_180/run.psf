@@ -1,0 +1,28 @@
+PSF
+
+       1 !NTITLE
+None
+
+       4 !NATOM
+       1 MOL     1 MOL     Br   Br     0.0000     1.000000 0
+       2 MOL     1 MOL     Cl   Cl     0.0000     1.000000 0
+       3 MOL     1 MOL     C    C      0.0000     1.000000 0
+       4 MOL     1 MOL     H    H      0.0000     1.000000 0
+
+       3 !NBOND
+       1       3       2       3       3       4
+
+       3 !NTHETA
+       1       3       4       1       3       2       2       3       4
+
+       0 !NPHI
+
+       1 !NIMPHI
+       1       3       2       4
+
+       0 !NDON
+
+       0 !NNB
+
+       0 !NGRP
+
